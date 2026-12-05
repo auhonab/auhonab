@@ -1,96 +1,120 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&size=28&pause=1000&color=F7CA16&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Auhona+%F0%9F%91%8B;AI%2FML+Engineer+%7C+Researcher+%7C+Builder;%22Until+death%2C+all+defeat+is+psychological.%22)](https://git.io/typing-svg)
+<a href="https://auhona.vercel.app">
+  <img src="assets/pixel-studio.svg" width="100%" alt="Pixel-art studio at night in Toronto: a neon sign reading Auhona Basu, a retro computer scrolling her experience and research, a bookshelf of languages and a sleeping cat."/>
+</a>
+
+<a href="https://auhona.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-auhona.vercel.app-ff6b98?style=for-the-badge&labelColor=1c1832"/></a>
+<a href="https://www.linkedin.com/in/auhona-basu"><img src="https://img.shields.io/badge/LINKEDIN-auhona--basu-ffcf6b?style=for-the-badge&logo=linkedin&logoColor=ffcf6b&labelColor=1c1832"/></a>
+<a href="https://scholar.google.com/citations?user=gwE1qdgAAAAJ&hl=en"><img src="https://img.shields.io/badge/SCHOLAR-research-5fd17f?style=for-the-badge&logo=googlescholar&logoColor=5fd17f&labelColor=1c1832"/></a>
+<a href="mailto:auhonabasu03@gmail.com"><img src="https://img.shields.io/badge/EMAIL-say_hi-5bc0c7?style=for-the-badge&logo=gmail&logoColor=5bc0c7&labelColor=1c1832"/></a>
 
 </div>
 
-### 🧠 About Me
+<br/>
 
-- 🎓 Specialized Honours B.Eng, Computer Engineering @ **York University, Lassonde School of Engineering** — Class of 2027
-- 💼 ML/GenAI experience across **Ericsson AB** (RAG pipelines, FastAPI, LLMs) and **Bajaj Finserv** (credit risk modeling on 350K+ records, 87% accuracy)
-- 🏛️ Co-President, **York University AI & Data Society** — grew from Team Lead → VP → Co-President
-- 📝 Published researcher — IJRASET 2024, hierarchical Conv-LSTM + LLM stock forecasting
-- 🏆 Active hackathon competitor — ElleHacks, UofTHacks, Hack The Six, GirlScript Summer of Code
-- 🌱 Currently deepening my work in applied ML, explainable AI, and full-stack systems
-- 👩🏻 Pronouns: She/Her
+## ▸ `whoami`
 
----
+I'm a Computer Engineering student at **York University (Lassonde)**. I take messy, high-stakes data and turn it into tools people can rely on: RAG pipelines grounded in **15,000+ embeddings**, credit-risk models trained on **350,000+ records**, and products shipped in **12-hour hackathons**.
 
-### 💼 Experience & Leadership
+```diff
++ now        researching zero-trust security for autonomous AI agents
++ now        Design Lead @ WiSE · Design Exec @ ElleHacks
++ seeking    Summer 2027 SWE / ML / AI internships in Ontario
+- not into   8–16 month co-ops
+```
 
-| Role | Organization | Focus |
+## ▸ `cat experience.log`
+
+| | Role | What I shipped |
 |---|---|---|
-| ML/GenAI Intern | Ericsson AB | RAG pipelines, FastAPI, LLM integration |
-| Data Science Intern | Bajaj Finserv | Credit risk modeling, 350K+ record pipeline |
-| Co-President | York University AI & Data Society | Community strategy, technical programming |
-| Year Rep | Women in Science and Engineering (WISE) | Peer mentorship, outreach |
-| Admin | York Science Collective | Community management |
-| Student Ambassador | IBM Z | Mainframe & enterprise tech advocacy |
-| Student Mentee [SwM] | Dell Technologies | Career development program |
+| **Ericsson AB** | ML & Gen-AI Intern · 2025 | A 5-layer interview automation platform that cut interview time by **50%+**. It used a RAG pipeline for LLM evals and a FastAPI + PostgreSQL backend. |
+| **Bajaj Finserv** | AI/ML Intern · 2024 | Loan-default prediction at **87% accuracy** across **350K+** records. |
+| **AI & Data Society, YorkU** | Co-President · 2025–26 | Grew from Team Lead → VP → Co-President. Ran workshops, speaker sessions and hackathons. |
+| **IRDL, York University** | Comms & Website Assistant · 2026– | Runs the lab's website, designs its posters and revived its LinkedIn. |
 
----
+<details>
+<summary><b>more leadership & programs</b></summary>
+<br/>
 
-### 🚀 Featured Projects
+Design Lead & Year Rep, **WiSE** · Design Executive, **ElleHacks** · Student Ambassador, **Lassonde** · Engagement Champion, **YorkU International** · Administrator, **York Science Collective** · Student Ambassador, **IBM Z** · SOAR Mentee, **Dell Technologies** · Facilitator Program '25, **Google Cloud** (300+ labs, 90+ badges)
 
-- **TrustScript-XAI** — Hybrid ViT + GAT deep learning system for forensic handwriting classification, with SHAP & GNNExplainer explainability (demoed at Google Toronto HQ)
-- **PaperIQ** — Hackathon project (build details evolving)
-- **Stock Forecasting Research** — Hierarchical Conv-LSTM + LLM architecture, published in IJRASET 2024
+</details>
 
----
+## ▸ `ls research/`
 
-### 💻 Tech Stack
+| | Paper | Venue |
+|---|---|---|
+| 🔐 | **Deterministic Pre-Action Authorization and Zero-Trust Runtime Verification for Autonomous AI Agents** | IIP Series Vol. 6 · 2026 · [DOI](https://www.doi.org/10.58532/nbennur3409C1) |
+| 🔍 | **TrustScript-XAI**: a ViT + GAT hybrid for forensic handwriting classification, reaching **93.56%** accuracy and **0.970** ROC-AUC | DABCon 2026 · *Oral* |
+| 📈 | **Hierarchical Conv-LSTM + LLM Model for Holistic Stock Forecasting**, with **55%** lower MAE and **47%** lower RMSE | IJRASET 2024 · [arXiv](https://arxiv.org/abs/2410.12807) |
 
-**Languages**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+## ▸ `ls projects/`
 
-**Frameworks**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Poetry](https://img.shields.io/badge/Poetry-%233B82F6.svg?style=for-the-badge&logo=poetry&logoColor=0B3D8D)
+| Project | What it does | Built with |
+|---|---|---|
+| 🏆 **[Coven](https://coven-henna.vercel.app/)** | *Winner, UofTHacks 2026.* A monster-themed survival planner for students. | React · Vite · Groq Vision AI |
+| 🎙️ **[AptWise](https://github.com/orgs/AptWise/repositories)** | AI mock interviews any time, with NLP feedback. | FastAPI · React · PostgreSQL · Qdrant |
+| 💌 **[EverAfter Keepsake](https://everafter-keepsake.vercel.app/)** | A friendship memory book with timelines, maps and AI-written poems. | Next.js · MongoDB · Gemini · Clerk |
+| 💳 **[Loan Prediction](https://github.com/auhonab/Loan-Prediction-Model)** | A Random Forest credit-risk model. | scikit-learn · Pandas |
+| 💧 **[Water Consumption](https://github.com/auhonab/Water_Consumption)** | LSTM forecasting of water demand. | TensorFlow · LSTM |
+| 🌱 **[Plant Watering System](https://github.com/auhonab/Automated-Plant-Watering-System-Java)** | IoT watering driven by soil moisture. | Java · Arduino |
 
-**Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+## ▸ `cat stack.yaml`
 
-**Tools**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
+<div align="center">
 
----
+**languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css,md&perline=9"/>
 
-### 🌐 Connect With Me
+**ai · ml · data**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=9"/><br/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG-1c1832?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLMs-1c1832?style=flat-square"/>
+<img src="https://img.shields.io/badge/NLP-1c1832?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Groq_Vision-F55036?style=flat-square"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/auhona-basu)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/auhona_03)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:auhonabasu03@gmail.com)
+**frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite&perline=9"/><br/>
+<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white"/>
+
+**backend**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs&perline=9"/><br/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Alembic-6BA81E?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST_APIs-1c1832?style=flat-square"/>
+
+**databases**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,cassandra,sqlite&perline=9"/><br/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
+
+**cloud · devops · tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,gcp,vercel,netlify,postman,vscode,npm&perline=10"/><br/>
+<img src="https://img.shields.io/badge/Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
+<img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
+<img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nodemon-76D04B?style=flat-square&logo=nodemon&logoColor=white"/>
+
+**hardware · systems**<br/>
+<img src="https://skillicons.dev/icons?i=arduino&perline=9"/><br/>
+<img src="https://img.shields.io/badge/RISC--V_Assembly-283272?style=flat-square&logo=riscv&logoColor=white"/>
+<img src="https://img.shields.io/badge/Unix_Systems_Programming-1c1832?style=flat-square"/>
+
+</div>
+
+<br/>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/auhonab/auhonab/output/github-snake-dark.svg" />
@@ -98,6 +122,6 @@
   <img alt="github-snake" src="https://raw.githubusercontent.com/auhonab/auhonab/output/github-snake.svg" />
 </picture>
 
-<i>"Until death, all defeat is psychological."</i>
+<img src="assets/aquarium.svg" width="100%" alt="Pixel-art aquarium: fish named after her tech stack swim past seaweed, a castle and a glowing 2027 treasure chest. A plaque reads Thanks for swimming by."/>
 
 </div>

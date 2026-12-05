@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://auhona.vercel.app">
-  <img src="assets/pixel-studio.svg" width="100%" alt="Pixel-art studio at night in Toronto: a neon sign reading Auhona Basu, a retro computer scrolling her experience and research, a bookshelf of languages and a sleeping cat."/>
+  <img src="pixel-studio.svg" width="100%" alt="Pixel-art studio at night in Toronto: a neon sign reading Auhona Basu, a retro computer scrolling her experience and research, a bookshelf of languages and a sleeping cat."/>
 </a>
 
 <a href="https://auhona.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-auhona.vercel.app-ff6b98?style=for-the-badge&labelColor=1c1832"/></a>
@@ -122,6 +122,6 @@ Design Lead & Year Rep, **WiSE** · Design Executive, **ElleHacks** · Student A
   <img alt="github-snake" src="https://raw.githubusercontent.com/auhonab/auhonab/output/github-snake.svg" />
 </picture>
 
-<img src="assets/aquarium.svg" width="100%" alt="Pixel-art aquarium: fish named after her tech stack swim past seaweed, a castle and a glowing 2027 treasure chest. A plaque reads Thanks for swimming by."/>
+<img src="aquarium.svg" width="100%" alt="Pixel-art aquarium: fish named after her tech stack swim past seaweed, a castle and a glowing 2027 treasure chest. A plaque reads Thanks for swimming by."/>
 
 </div>

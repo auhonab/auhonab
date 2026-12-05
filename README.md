@@ -15,13 +15,46 @@
 
 ## ▸ `whoami`
 
-I'm a Computer Engineering student at **York University (Lassonde)**. I take messy, high-stakes data and turn it into tools people can rely on: RAG pipelines grounded in **15,000+ embeddings**, credit-risk models trained on **350,000+ records**, and products shipped in **12-hour hackathons**.
-
+### Hi, I'm Auhona 👋
+ 
+I teach machines to explain themselves, catch forged handwriting, and ask permission before they touch your money. The rest of the time I'm in a club meeting. Usually more than one. My Google Calendar has filed a complaint.
+ 
+```console
+$ whoami
+auhona basu
+b.eng (hons) computer engineering @ york u, lassonde · class of 2028
+ml/genai @ ericsson · ai/ml @ bajaj finserv · published researcher
+professional hackathon attendee · amateur sleeper
+ 
+$ uptime
+up since 2023 · 12 roles · 6 hackathons · 1 trophy · 0 naps · load average: yes
+```
+ 
+```console
+$ ps aux --sort=-commitment
+PID  ROLE                         WHERE                     STATUS
+001  co-president                 AI & Data Society         ran the whole show
+002  comms & web assistant        IRDL @ YorkU              shipping pages + posters
+003  year rep '24 > design lead   WiSE                      level up unlocked
+004  design executive '26         ElleHacks                 designing the hack I used to compete in
+005  administrator                York Science Collective   keeping science organised
+006  student ambassador           Lassonde                  10/10 would engineer again
+007  engagement champion          YorkU International       making Toronto feel like home
+008  conversation partner         ECP                       professional yapper (certified)
+009  academic associate           USAY                      paying the tutoring forward
+010  member '24-25                Sustainability LLC & CEC  saving the planet, part-time
+011  redpack volunteer '24-26     YFS                       orientation week MVP
+012  hacker                       ElleHacks '24 '25 '26     sleep-deprived, thriving
+                                  UofTHacks '25 '26 (won!)
+                                  Hack The Six '25
+```
+ 
 ```diff
-+ now        researching zero-trust security for autonomous AI agents
-+ now        Design Lead @ WiSE · Design Exec @ ElleHacks
-+ seeking    Summer 2027 SWE / ML / AI internships in Ontario
-- not into   8–16 month co-ops
+known bugs:
+- says "one quick question", asks four
+- will redesign your club's poster without being asked
+- treats every 12-hour hackathon as a personality test (passed once, with a trophy)
++ feature, not a bug: holds the door open for whoever's next
 ```
 
 ## ▸ `cat experience.log`
